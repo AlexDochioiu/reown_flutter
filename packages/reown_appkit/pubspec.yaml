@@ -25,7 +25,7 @@ dependencies:
   http: ^1.2.2
   intl: ^0.20.1
   json_annotation: ^4.9.0
-  pinenacl: ^0.6.0
+  pinenacl: '>=0.6.0 <0.8.0'
   plugin_platform_interface: ^2.1.8
   qr_flutter_wc: ^0.0.3
   reown_core: ^1.5.3
